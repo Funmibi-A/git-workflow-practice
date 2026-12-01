@@ -419,5 +419,4 @@ Through this project, I gained practical experience with:
 - Using Pull Requests to review and merge changes into `main`.
 - Maintaining project documentation and recording practical work.
 
-EOF
 
