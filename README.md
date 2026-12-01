@@ -419,18 +419,5 @@ Through this project, I gained practical experience with:
 - Using Pull Requests to review and merge changes into `main`.
 - Maintaining project documentation and recording practical work.
 
-## Conclusion
-
-This project provided practical experience with Git and GitHub workflows used in software development and collaborative engineering environments.
-
-The exercises covered the process from initializing a local repository to managing branches, resolving conflicts, working with remote repositories and submitting Pull Requests.
-
-The project also provided an opportunity to practise documenting technical work and maintaining a clear version control history.
-
----
-
-**Repository:** [Funmibi-A/git-workflow-practice](https://github.com/Funmibi-A/git-workflow-practice)
-
-**Author:** [Funmibi-A](https://github.com/Funmibi-A)
 EOF
 
